@@ -1,0 +1,15 @@
+# Caché de modelos y datasets (varios GB; se descarga al ejecutar)
+data/
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+# Entornos y secretos
+.env
+.venv/
+env/
+*.token
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
