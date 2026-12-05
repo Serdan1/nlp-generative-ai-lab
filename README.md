@@ -222,4 +222,4 @@ cuando se pida, y añade tu ID (`/mi_id`) a `IDS_PERMITIDOS`.
   AI, uso no comercial) y Qwen2.5 (Apache 2.0). Este repositorio no redistribuye ningún peso.
 - Mi código se publica con licencia [MIT](LICENSE).
 
-**Autor:** Dani ([Serdan1](https://github.com/Serdan1)) · Estudiante de Ingeniería Informática
+**Autor:** Daniel Serrano Martin ([Serdan1](https://github.com/Serdan1)) · Estudiante de Ingeniería Informática
